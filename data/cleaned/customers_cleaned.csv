@@ -1,0 +1,10 @@
+customer_id,name,email,phone,city,registration_date,status,email_valid,phone_valid
+101,Akash Bhalke,akash@example.com,9876543210,Pune,2025-01-10,Active,True,True
+102,Priya Shah,,9988776655,Mumbai,2025-01-11,Active,False,True
+103,Rahul Patil,rahul@example,abc123,Nashik,2025-01-12,Inactive,False,False
+104,Unknown,sneha@example.com,9123456789,Nagpur,2025-01-15,Active,True,True
+105,Amit Joshi,amit@example.com,9876501234,Pune,2025-02-01,Inactive,True,True
+106,Neha Kulkarni,neha@example.com,987654321,Mumbai,2025-02-03,Active,True,False
+107,Rohan Deshmukh,rohan@example.com,9988123456,Unknown,2025-02-05,Active,True,True
+108,Meera Patil,meera@example.com,9765432109,Nashik,2025-02-06,Active,True,True
+109,Sachin More,sachin@example.com,9876512345,Pune,,Active,True,True
